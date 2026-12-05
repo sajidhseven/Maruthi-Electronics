@@ -1,0 +1,415 @@
+/* ==========================================================================
+   MARUTHI ELECTRONICS — ULTRA-PREMIUM MODERN FOOTER STYLES
+   ========================================================================== */
+
+.footer-root {
+  background: #070b14;
+  color: #94a3b8;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Ambient glow background accent */
+.footer-ambient-glow {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 280px;
+  background: radial-gradient(ellipse at top, rgba(242, 101, 34, 0.12) 0%, rgba(6, 182, 212, 0.04) 45%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.footer-top-accent-bar {
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, #ea580c 0%, #f26522 30%, #06b6d4 70%, #ea580c 100%);
+  position: relative;
+  z-index: 1;
+}
+
+.footer-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   MAIN FOOTER 3-COLUMN GRID
+   ────────────────────────────────────────────────────────────────────────── */
+.footer-main-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.2fr;
+  gap: 60px;
+  padding: 56px 0 44px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Column 1: Brand & Identity */
+.footer-brand-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand-header {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 18px;
+  width: fit-content;
+  transition: opacity 0.2s ease;
+}
+
+.footer-brand-header:hover {
+  opacity: 0.9;
+}
+
+.footer-brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  line-height: 0.95;
+}
+
+.footer-brand-title {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  font-style: italic;
+  color: #f26522;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+.footer-brand-reg {
+  font-size: 12px;
+  font-weight: 700;
+  color: #f26522;
+  margin-left: 2px;
+  vertical-align: top;
+}
+
+.footer-brand-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  color: #e2e8f0;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.footer-brand-bio {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #94a3b8;
+  margin-bottom: 28px;
+  max-width: 380px;
+}
+
+.footer-social-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-social-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #cbd5e1;
+}
+
+.footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-social-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-social-icon:hover {
+  background: #f26522;
+  border-color: #f26522;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(242, 101, 34, 0.4);
+}
+
+/* Column 2: Top Categories */
+.footer-nav-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-column-heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.2px;
+  margin-bottom: 22px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-column-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 32px;
+  height: 2px;
+  background: #f26522;
+  border-radius: 2px;
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #94a3b8;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.footer-link-chevron {
+  color: #f26522;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.footer-nav-link:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+.footer-nav-link:hover .footer-link-chevron {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Column 3: Store Hotline & Visit Us */
+.footer-contact-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-hotline-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hotline-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-beacon-dot {
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+  animation: pulseBeacon 2s infinite;
+}
+
+@keyframes pulseBeacon {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+  }
+
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(34, 197, 94, 0);
+  }
+
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+  }
+}
+
+.status-beacon-text {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #4ade80;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hotline-number-link {
+  font-size: 19px;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: -0.3px;
+  transition: color 0.2s ease;
+}
+
+.hotline-number-link:hover {
+  color: #f26522;
+}
+
+.hotline-timings {
+  font-size: 12px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-contact-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13.5px;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+.footer-contact-icon {
+  color: #f26522;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.footer-contact-row a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-contact-row a:hover {
+  color: #f26522;
+}
+
+.whatsapp-chat-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 16px;
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  border-radius: 10px;
+  color: #25d366;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 8px;
+  transition: all 0.25s ease;
+}
+
+.whatsapp-chat-btn:hover {
+  background: #25d366;
+  color: #052e16;
+  border-color: #25d366;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+  transform: translateY(-2px);
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   BOTTOM BAR
+   ────────────────────────────────────────────────────────────────────────── */
+.footer-bottom-bar {
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0;
+}
+
+.footer-copyright-text {
+  font-size: 13.5px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   RESPONSIVE BREAKPOINTS
+   ────────────────────────────────────────────────────────────────────────── */
+@media (max-width: 992px) {
+  .footer-main-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 44px 0 36px;
+  }
+
+  .footer-brand-column {
+    grid-column: span 2;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-main-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 36px 0 28px;
+  }
+
+  .footer-brand-column {
+    grid-column: span 1;
+  }
+
+  .footer-bottom-bar {
+    padding: 20px 0;
+  }
+}

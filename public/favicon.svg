@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A24" />
+      <stop offset="60%" stop-color="#F26522" />
+      <stop offset="100%" stop-color="#D9480F" />
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="40%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#007A78" />
+    </linearGradient>
+    <linearGradient id="tealFold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#005B58" />
+      <stop offset="100%" stop-color="#007A78" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#004D4A" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background rounded squircle -->
+  <rect width="64" height="64" rx="14" fill="#FFFFFF" />
+  <rect x="1" y="1" width="62" height="62" rx="13" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Orange M Left Stem & Base -->
+  <path d="M12 21 H19 V41 H12 Z" fill="url(#orangeGrad)" />
+  <path d="M8 41 H23 V46 H8 Z" fill="url(#orangeGrad)" />
+
+  <!-- Orange E Right Stem & Arms -->
+  <path d="M42 21 H49 V41 H42 Z" fill="url(#orangeGrad)" />
+  <path d="M42 21 H56 V26 H42 Z" fill="url(#orangeGrad)" />
+  <path d="M42 32 H54 V36.5 H42 Z" fill="url(#orangeGrad)" />
+  <path d="M38 41 H56 V46 H38 Z" fill="url(#orangeGrad)" />
+
+  <!-- Teal Folded Ribbon 'V' -->
+  <!-- Top left reverse tab -->
+  <polygon points="9,13 13,13 13,17 9,17" fill="url(#tealFold)" />
+  <!-- Left wing -->
+  <polygon points="9,13 13,13 32,45 28,45" fill="url(#tealGrad)" filter="url(#shadow)" />
+  <!-- Right wing -->
+  <polygon points="28,45 32,45 55,13 51,13" fill="url(#tealGrad)" filter="url(#shadow)" />
+  <!-- Top right reverse tab -->
+  <polygon points="51,13 55,13 55,17 51,17" fill="url(#tealFold)" />
+</svg>
